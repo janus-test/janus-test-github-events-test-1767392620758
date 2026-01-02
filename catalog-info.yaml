@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+    kind: Component
+    metadata:
+      name: janus-test-github-events-test-1767392620758
+      annotations:
+        github.com/project-slug: janus-test/janus-test-github-events-test-1767392620758
+      description: E2E test component for github events module
+    spec:
+      type: other
+      lifecycle: unknown
+      owner: user:default/rhdh-qe-2
